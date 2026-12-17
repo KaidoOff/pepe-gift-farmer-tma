@@ -1,0 +1,80 @@
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.amountRow {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+    border-radius: 32px;
+
+    background: transparent;
+    border: 1px solid transparent;
+
+    transition: 0.2s;
+    width: fit-content;
+
+    margin: 0 auto;
+
+    input {
+        flex: 1;
+        background: transparent;
+        border: none;
+        outline: none;
+
+        font-size: 32px;
+        font-weight: 800;
+        color: white;
+        width: 100px;
+        caret-color: #1c56f1;
+
+        text-align: center;
+
+        &::placeholder {
+            color: rgba(255, 255, 255, 0.3);
+            font-weight: 800;
+        }
+    }
+
+    &:focus-within {
+        border-color: transparent;
+    }
+}
+
+.dollar {
+    font-size: 28px;
+    font-weight: 800;
+    margin-left: 6px;
+}
+
+.max {
+    margin-left: 16px;
+    background: transparent;
+    color: #1c56f1;
+    border: none;
+    border-radius: 20px;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+
+    &:disabled {
+        opacity: 0.3;
+        cursor: not-allowed;
+    }
+}
+
+.error {
+    caret-color: red !important;
+}
+
+.errorText {
+    font-size: 12px;
+    color: red;
+    text-align: center;
+}

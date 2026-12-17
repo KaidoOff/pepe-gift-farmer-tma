@@ -1,0 +1,128 @@
+.HomeBody{
+    width: 100%;
+    height: 100%;
+    
+    .wrapper{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        position: relative;
+        z-index: 2;
+        padding-top: 12px;
+
+        .info{
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+
+            .income{
+                display: flex;
+                flex-direction: column;
+                padding: 10px 20px 8px;
+                background: rgba(255, 255, 255, 0.1);
+                border-width: 1px 0px;
+                border-style: solid;
+                border-color: rgba(255, 255, 255, 0.4);
+                backdrop-filter: blur(15.25px);
+                border-radius: 24px;
+                width: fit-content;
+                align-items: center;
+
+                span{
+                    font-size: 10px;
+                    
+                }
+
+                p{
+                    font-size: 22px;
+                    font-weight: 800;
+                    padding-top: 2px;
+                }
+            }
+        }
+    }
+    
+}
+
+.progress{
+    /* margin-bottom: var(--app-padding); */
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+
+.HomeBackground{
+    position: absolute;
+    pointer-events: none;
+    user-select: none;
+    z-index: 0;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+.HomeButtons{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    button{
+        font-size: 14px;
+        
+    }
+}
+
+.UpgradeIncome{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    p{
+        display: flex;
+        justify-content: space-between;
+
+        span{
+            display: flex;
+            align-items: center;
+            gap: 3px;
+        }
+    }
+
+    .lvl{
+        font-size: 16px;
+        font-weight: 600;
+    }
+
+    .income{
+        font-size: 14px;
+        span{
+            &:first-child{
+                color:rgba(255, 255, 255, 0.7);
+            }
+            &:last-child{
+                color: #06CF17;
+                font-weight: 600;
+            }
+        }
+    }
+
+}
+
+.bottomContent{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}

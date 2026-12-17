@@ -1,0 +1,30 @@
+.tabs {
+    display: flex;
+    background: #1c1f2a;
+    border-radius: 16px;
+    padding: 4px;
+    background: rgba(118, 118, 128, 0.24);
+    text-transform: uppercase;
+}
+
+.fullWidth {
+    width: 100%;
+}
+
+.tab {
+    flex: 1;
+    height: 32px;
+    border-radius: 32px;
+    border: none;
+    background: transparent;
+    color: #9aa0b4;
+    cursor: pointer;
+    transition: 0.2s;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.active {
+    background: rgba(255, 255, 255, 0.27);
+    color: white;
+}

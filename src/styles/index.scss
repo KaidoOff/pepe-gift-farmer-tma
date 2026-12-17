@@ -1,0 +1,47 @@
+@use './variables';
+@use './fonts';
+
+* {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+    font-family: 'Manrope', sans-serif!important;
+}
+
+html,
+body,
+#root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background: var(--tg-bg);
+    color: var(--tg-text);
+    font-family: 'Manrope', sans-serif!important;
+    touch-action: pan-x pan-y;
+    user-select: none;
+}
+
+body, h1, h2, h3, h4, p,
+figure, blockquote, dl, dd {
+    margin: 0;
+}
+
+body {
+    overflow: hidden;
+}
+
+@media (min-width: 768px) {
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: radial-gradient(circle at top, #1a1a2e, #0f0f0f);
+    }
+
+    #root {
+        width: 430px;
+        height: 860px;
+        border-radius: 32px;
+        overflow: hidden;
+        box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
+    }
+}

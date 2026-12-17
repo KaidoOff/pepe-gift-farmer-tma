@@ -1,0 +1,35 @@
+.wrapper {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+    justify-content: space-between;
+    align-self: center;
+}
+
+.button {
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.1);
+    background: #1f1f1f;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+    transition: 0.2s;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    &:disabled {
+        opacity: 0.3;
+        cursor: not-allowed;
+    }
+
+    &:hover:not(:disabled) {
+        border-color: rgba(255,255,255,0.3);
+    }
+}
+
+.active {
+    border: 1px solid #3b82f6;
+    box-shadow: 0 0 0 2px rgba(59,130,246,0.3);
+}

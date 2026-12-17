@@ -1,0 +1,16 @@
+:root {
+    --tg-bg: linear-gradient(180deg, #090C1A 0%, #05134B 100%);
+    --tg-secondary-bg: #1c1c1e;
+    --tg-text: #ffffff;
+    --tg-hint: #8e8e93;
+    --tg-accent: #2ea6ff;
+
+    /* Layout */
+    --app-max-width: 480px;
+    --app-padding: 16px;
+    /* Blur */
+    --blur-bg: blur(20px);
+
+    --topbar-height: 0px;
+    --toast-offset: 20px;
+  }

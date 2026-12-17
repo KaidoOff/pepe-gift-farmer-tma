@@ -1,0 +1,56 @@
+.BottomBar{
+    width: 100%;
+    padding: 0 var(--app-padding);
+    padding-top: var(--app-padding);
+    background-color: rgba($color: #fff, $alpha: 0.05);
+    padding-bottom: max(var(--tg-content-safe-area-inset-top), var(--app-padding));
+    border-top-left-radius: 32px;
+    border-top-right-radius: 32px;
+    border-top: 1.5px solid rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15.25px);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: relative;
+    z-index: 10;
+}
+
+.BottomNav{
+    width: 100%;
+    padding: 4px;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1.5px solid rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(15.25px);
+    border-radius: 32px;
+    display: flex;
+    border-left: 0;
+    border-right: 0;
+    
+    .NavButton{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        border: 0;
+        outline: 0;
+        cursor: pointer;
+        background: transparent;
+        color: white;
+        align-items: center;
+        border-radius: 32px;
+        justify-content: center;
+        height: 50px;
+        text-decoration: none;
+
+        &.active, &:hover{
+            background: rgba(255, 255, 255, 0.1);
+            transition: 0.3s;
+        }
+
+        span{
+            font-size: 10px;
+            font-weight: 600;
+            margin-top: 4px;
+        }
+    }
+}

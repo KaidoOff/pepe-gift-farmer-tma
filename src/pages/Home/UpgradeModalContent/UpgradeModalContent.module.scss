@@ -1,0 +1,64 @@
+.modal {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.title {
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.subtitle{
+    margin-top: 0;
+    color: rgba($color: #fff, $alpha: 0.6);
+    font-size: 12px;
+}
+
+.block {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    .fromTo{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        p{
+            font-size: 16px;
+            font-size: 700;
+        }
+    }
+
+    span{
+        display: flex;
+        justify-content: space-between;
+        
+        span{
+            font-weight: 600;
+            color: #06CF17;
+        }
+    }
+
+    p {
+        font-size: 16px;
+        font-weight: 500;
+    }
+
+    span {
+        color: #fff;
+        font-size: 14px;
+    }
+}
+
+.cost {
+    font-size: 14px;
+    color: rgba($color: #fff, $alpha: 0.7);
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+
+    span{
+        color: white;
+    }
+}

@@ -1,0 +1,28 @@
+.TopBar{
+    width: 100%;
+    padding: 0 var(--app-padding);
+    padding-top: max(var(--tg-content-safe-area-inset-top), var(--app-padding));
+    /* height: var(--tg-content-safe-area-inset-top); */
+    background-color: rgba($color: #fff, $alpha: 0.05);
+    padding-bottom: 24px;
+    border-bottom-left-radius: 32px;
+    border-bottom-right-radius: 32px;
+    border-bottom: 1.5px solid rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15.25px);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    position: relative;
+    z-index: 10;
+
+    .topBarAppName{
+        text-align: center;
+        font-weight: 800;
+        font-size: 14px;
+        /* margin-top: 10px; */
+    }
+
+    &.noContent{
+        padding-top: var(--app-padding);
+    }
+}

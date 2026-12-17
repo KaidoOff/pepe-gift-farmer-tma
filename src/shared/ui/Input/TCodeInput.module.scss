@@ -1,0 +1,27 @@
+.wrapper {
+    display: flex;
+    gap: 12px;
+}
+
+.input {
+    width: 44px;
+    height: 44px;
+    text-align: center;
+    font-size: 16px;
+    border-radius: 12px;
+    background: rgba(#fff, 0.1);
+    border: 1px solid transparent;
+    color: white;
+    outline: none;
+    transition: 0.2s;
+    font-weight: 500;
+    font-family: 'Manrope', sans-serif;
+
+    &:focus {
+        border-color: #1C56F1;
+    }
+}
+
+.error .input {
+    border-color: red;
+}

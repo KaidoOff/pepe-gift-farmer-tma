@@ -1,0 +1,17 @@
+.app {
+    position: relative;
+    height: 100%;
+    width: 100%;
+    max-width: var(--app-max-width);
+    margin: 0 auto;
+    background: var(--tg-bg);
+    display: flex;
+    flex-direction: column;
+}
+
+.content {
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 0 var(--app-padding);
+}
